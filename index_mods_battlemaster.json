@@ -238,5 +238,17 @@
 "bytes": 139730,
 "fmt": "webp",
 "tipo": "FaceURL"
+},
+"41010": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-02-smallrect-smooth.unity3d",
+"bytes": 100475,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
+},
+"41018": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/v1/battlemaster-rugged-02-smallrect-5mm-border.obj",
+"bytes": 64567,
+"fmt": "obj",
+"tipo": "MeshURL"
 }
 }
